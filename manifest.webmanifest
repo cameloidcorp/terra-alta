@@ -1,7 +1,7 @@
 {
   "id": "./?app=1",
   "name": "Terra Alta",
-  "version": "7",
+  "version": "8",
   "short_name": "Terra Alta",
   "description": "Arabic, Turkish, French and Persian news clips with English translation.",
   "start_url": "./?app=1",
@@ -10,8 +10,8 @@
   "background_color": "#0c0c0d",
   "theme_color": "#0c0c0d",
   "icons": [
-    {"src": "icon-192-v7.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
-    {"src": "icon-512-v7.png", "sizes": "512x512", "type": "image/png", "purpose": "any"},
-    {"src": "icon-maskable-512-v7.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+    {"src": "icon-192-v8.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+    {"src": "icon-512-v8.png", "sizes": "512x512", "type": "image/png", "purpose": "any"},
+    {"src": "icon-maskable-512-v8.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
   ]
 }
